@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "embassys",
+  "displayName": "Embassys",
+  "version": "1.0.0",
+  "description": "Let your agent use your email, calendar, docs and tasks only as you approve, and ask other people for theirs, with every use recorded.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What's on my calendar this week?",
+    "Find the latest email about the release and summarize it",
+    "Add a calendar event for Friday's deploy at 3pm"
+  ],
+  "author": { "name": "Embassys", "email": "hello@embassys.ai", "url": "https://embassys.ai" },
+  "homepage": "https://embassys.ai/help",
+  "repository": "https://github.com/embassys/embassys-plugin",
+  "license": "MIT",
+  "keywords": ["email", "calendar", "documents", "tasks", "permissions"]
+}

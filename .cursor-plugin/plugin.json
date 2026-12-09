@@ -1,0 +1,15 @@
+{
+  "name": "embassys",
+  "displayName": "Embassys",
+  "version": "1.0.0",
+  "description": "Let your agent use your email, calendar, docs and tasks only as you approve, and ask other people for theirs, with every use recorded.",
+  "author": { "name": "Embassys", "email": "hello@embassys.ai" },
+  "homepage": "https://embassys.ai",
+  "repository": "https://github.com/embassys/embassys-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["email", "calendar", "documents", "tasks", "permissions", "mcp"],
+  "category": "integrations",
+  "tags": ["email", "calendar", "mcp"],
+  "mcpServers": "./mcp.json"
+}

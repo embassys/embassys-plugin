@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "embassys": { "type": "http", "url": "https://app.embassys.ai/mcp" }
+  }
+}
