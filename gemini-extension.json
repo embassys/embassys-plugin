@@ -1,0 +1,8 @@
+{
+  "name": "embassys",
+  "version": "1.0.0",
+  "description": "Let your agent use your email, calendar, docs and tasks only as you approve, and ask other people for theirs, with every use recorded.",
+  "mcpServers": {
+    "embassys": { "type": "http", "url": "https://app.embassys.ai/mcp" }
+  }
+}

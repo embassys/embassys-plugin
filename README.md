@@ -10,6 +10,7 @@ This plugin connects your agent to Embassys' MCP server at `https://app.embassys
 2. Install the plugin:
    - **Cursor:** from the Marketplace, or type `/add-plugin embassys` in chat.
    - **Antigravity:** from the Marketplace, or run `agy plugin install embassys@antigravity-plugins-partners`.
+   - **Gemini CLI:** run `gemini extensions install https://github.com/embassys/embassys-plugin`.
 3. On first use, sign in to Embassys in the browser window that opens and allow the agent. No API key is needed.
 
 To add the server without the plugin, use the URL `https://app.embassys.ai/mcp`. Any MCP client that supports OAuth can connect to it.
